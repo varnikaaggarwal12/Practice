@@ -1,13 +1,16 @@
 name: My first Workflow
-
-on: push
+on:
+  pull_request:
+    branches:
+      - main  
 
 jobs:
-  say-hello:
+  pr-check:
     runs-on: ubuntu-latest
 
     steps:
       - name: Print message
-        run: echo "Hello, GitHub Actions!"
+        run: echo "PR is created successfully!"
+
       - name: Print name
         run: echo "Varnika"
